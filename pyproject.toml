@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecograph"
+version = "0.1.0"
+description = "An open-source framework for ecological network modeling and geospatial analysis"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Abdel Moumen Keddani" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "geopandas",
+  "shapely",
+  "rasterio",
+  "networkx",
+  "matplotlib",
+  "scikit-learn"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "jupyter"
+]

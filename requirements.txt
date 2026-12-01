@@ -1,0 +1,10 @@
+numpy
+pandas
+geopandas
+shapely
+rasterio
+networkx
+matplotlib
+scikit-learn
+jupyter
+pytest

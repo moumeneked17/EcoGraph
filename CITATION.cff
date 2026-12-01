@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use EcoGraph, please cite it as follows."
+title: EcoGraph
+authors:
+  - family-names: Keddani
+    given-names: Abdel Moumen
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/ecograph"
+abstract: "EcoGraph is an open-source framework for representing, analyzing, and visualizing ecological systems as interconnected networks."
+keywords:
+  - ecology
+  - geospatial analysis
+  - graph theory
+  - environmental modeling
+  - landscape connectivity
